@@ -3,8 +3,32 @@
 All `make` commands are to be run from the directory that contains
 `properdocs.yml`, `docs`, and your `Makefile`.
 
-To check your Agda code, generate/update your local website,
+Agda-Pages supports generation of websites from plain Agda and literate 
+**LaTeX** (`*.lagda`, `*.lagda.tex`) or **Markdown** (`*.lagda.md`) Agda
+source files.
+
+Agda-Pages also supports generation of websites from HTML files that were
+previously generated using Agda from **plain Agda** source files.
+
+## Generation from Agda
+
+| Command        | Effect                                              |
+| -------------- | --------------------------------------------------- |
+| `make check`   | load the root module(s) and all imported modules    |
+| `make web`     | generate hyperlinked highlighted web pages          |
+| `make serve`   | browse the generated web pages using a local server |
+| `make deploy`  | deploy an *unversioned* website on GitHub Pages[^2] |
+
+[^2]:
+    In case of an [`RPC failed`][RPC failed] error, try running
+    `git config --global http.postBuffer 10g`.
+
+To check your Agda source code, generate/update your local website,
 and browse[^1] a preview of your website locally, run:
+
+[^1]:
+    By default, ProperDocs serves the website at `localhost:8000`. You can change
+    that by setting `SERVER` to a different port number in your Makefile.
 
 ```sh
 make check
@@ -17,10 +41,6 @@ Then to publish the generated website on GitHub Pages, run:
 ```sh
 make deploy
 ```
-
-[^1]:
-    By default, ProperDocs serves the website at `localhost:8000`. You can change
-    that by setting `SERVER` to a different port number in your Makefile.
 
 ProperDocs reports any broken internal links when serving or deploying the website.
 You can also check *before* deploying that all internal and external links are
@@ -39,16 +59,26 @@ should include the line:
 
 The Agda-Pages repository provides `skip.txt` to use as a default skip-file.
 
-| Command        | Effect                                              |
-| -------------- | --------------------------------------------------- |
-| `make check`   | load the root module(s) and all imported modules    |
-| `make web`     | generate hyperlinked highlighted web pages          |
-| `make serve`   | browse the generated web pages using a local server |
-| `make deploy`  | deploy an *unversioned* website on GitHub Pages[^2] |
+## Generation from HTML
 
-[^2]:
-    In case of an [`RPC failed`][RPC failed] error, try running
-    `git config --global http.postBuffer 10g`.
+| Command          | Effect                                              |
+| ---------------- | --------------------------------------------------- |
+| `make gen-pages` | generate web pages from HTML pages in `html`        |
+| `make gen-html`  | generate HTML pages in `html` from Agda source code |
+
+To generate an Agda-Pages website from existing HTML pages that were previously
+generated from *plain* Agda source code using Agda, copy the HTML pages to the
+`html` directory, then run:
+
+```sh
+make gen-pages
+```
+
+This supports generation of Agda-Pages websites that correspond to old versions
+of Agda libraries, where generation from the Agda source code might require
+installing an outdated version of Agda.
+
+The `make web` command simply combines `gen-html` with `gen-pages`.
 
 ## Versioning
 
@@ -94,15 +124,16 @@ For further version management commands, see the [mike] documentation.
 
 ## Miscellaneous
 
-| Command          | Effect                                                     |
-| ---------------- | ---------------------------------------------------------- |
-| `make clean`     | remove unprotected configuration-dependent generated files |
-| `make clean-all` | remove all unprotected generated files                     |
-| `make help`      | show explanations of the main targets                      |
+| Command            | Effect                                          |
+| ------------------ | ----------------------------------------------- |
+| `make clean`       | remove `html` and unprotected `docs/*.md` files |
+| `make clean-all`   | remove all generated files                      |
+| `make help`        | show explanations of the main targets           |
 
 !!! warning
 
     `make clean` and `make clean-all` **delete** the local generated website!
+    Regnerate before deploying.
 
 [mike]:       https://github.com/jimporter/mike/
 [linkcheck]:  https://github.com/filiph/linkcheck/
