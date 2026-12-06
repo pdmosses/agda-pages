@@ -14,30 +14,32 @@ theme:
   # Use local system fonts (instead of Google fonts such as Roboto):
   font: false
 
-  # The style of the bar at the top can be glass, primary, or accent:
-  topbar_style: primary
+  # Support automatic / light / dark modes, copied from MaterialX website
+  # https://github.com/jaywhj/mkdocs-materialx/blob/main/mkdocs.yml
 
-  # Support automatic / light / dark modes:
+  topbar_style: glass
+
   palette:
 
-    # Palette toggle for automatic mode
     - media: "(prefers-color-scheme)"
       toggle:
-        icon: material/lightbulb-auto
+        icon: material/brightness-auto
         name: Switch to light mode
 
-    # Palette toggle for light mode
     - media: "(prefers-color-scheme: light)"
-      scheme: default 
+      scheme: default
+      primary: purple # MaterialX: blue
+      accent: purple # MaterialX: light blue
       toggle:
-        icon: material/lightbulb
+        icon: material/brightness-5 # was: material/weather-sunny
         name: Switch to dark mode
 
-    # Palette toggle for dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
+      primary: purple
+      accent: purple
       toggle:
-        icon: material/lightbulb-outline
+        icon: material/brightness-4
         name: Switch to system preference
 
   features:

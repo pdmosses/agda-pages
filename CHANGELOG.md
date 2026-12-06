@@ -3,11 +3,12 @@
 The `main` branch of the Agda-Pages repository may have been updated since
 the latest release; significant unreleased updates are listed below.
 
-The Agda-Pages documentation website is built and deployed from the latest commit
-of the `main` branch.
-
 Major updates are generally tested in the `dev` branch of the repository before
 they are merged into the `main` branch.
+
+The *released* versions of the Agda-Pages documentation website are built and
+deployed from the latest commit of the `main` branch, and the `dev` version
+of the website from the latest commit of the `dev` branch.
 
 ## Upgrading to the latest commit
 
@@ -22,6 +23,17 @@ git submodule update --remote
 ----
 
 ## [Unreleased]
+
+These unreleased updates are **experimental**, and might not be included in
+any future release.
+
+### Changed
+
+These changes are intended to make the styling less obtrusive, and improve
+the contrast in the dark mode.
+
+-   Use `glass` for topbar style
+-   Use `purple` for primary and secondary colors
 
 ### Added
 
