@@ -22,23 +22,22 @@ git submodule update --remote
 
 ----
 
-## [Unreleased]
-
-These unreleased updates are **experimental**, and might not be included in
-any future release.
+## [Unreleased]: 2026-12-26
 
 ### Changed
 
-These changes are intended to make the styling less obtrusive, and improve
-the contrast in the dark mode.
+-   Fix CSS for `Background` class in LaTeX variant
+
+The following changes are intended to make the styling less obtrusive, and
+improve the contrast in the dark mode.
 
 -   Use `glass` for topbar style
 -   Use `purple` for primary and secondary colors
 
 ### Added
 
--   `make gen-latex` to generate `*.lagda` and `*.tex` files from `*.lagda.md` code
 -   `AGDA := ...` in Makefile to set command to run Agda (default: `agda`)
+-   `make gen-latex` to generate `*.lagda` and `*.tex` files from `*.lagda.md` code
 
 ----
 

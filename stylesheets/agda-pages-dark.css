@@ -40,8 +40,9 @@
 
   /* Standard attributes. */
   .Agda a { text-decoration: none }
-  .Agda a[href]:hover { background-color: #606060 }
-  .Agda [href].hover-highlight { background-color: #606060; }
+  .Agda a.Background { color: white; text-decoration: none }
+  .Agda a:not(Background)[href]:hover { background-color: #606060 }
+  .Agda a:not(Background)[href].hover-highlight { background-color: #606060 }
 
   :root > * {
     --md-typeset-mark-color: #606060;
