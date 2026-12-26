@@ -23,7 +23,13 @@ git submodule update --remote
 
 ## [Unreleased]
 
-No unreleased code updates.
+### Changed
+
+-   Fix CSS for `Background` class in LaTeX variant
+
+### Added
+
+-   `AGDA := ...` in Makefile to set command to run Agda (default: `agda`)
 
 ----
 
