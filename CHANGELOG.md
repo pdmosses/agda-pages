@@ -23,9 +23,15 @@ git submodule update --remote
 
 ## [Unreleased]
 
+No unreleased updates
+
+----
+
+## [0.2.2]: 2026-12-27
+
 ### Changed
 
--   Fix CSS for `Background` class in LaTeX variant
+-   Fix CSS for `Background` class in LaTeX variant, see [issue #6]
 
 ### Added
 
@@ -190,7 +196,10 @@ will be used for development, and inherently unstable.
 [MaterialX]:           https://jaywhj.github.io/mkdocs-materialx/index.html
 [Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/
 
-[unreleased]: https://github.com/pdmosses/agda-pages/compare/v0.2.1...HEAD
+[issue #6]:   https://github.com/pdmosses/agda-pages/issues/6
+
+[unreleased]: https://github.com/pdmosses/agda-pages/compare/v0.2.2...HEAD
+[0.2.2]:      https://github.com/pdmosses/agda-pages/compare/v0.2.1...v0.2.2
 [0.2.1]:      https://github.com/pdmosses/agda-pages/compare/v0.2.0...v0.2.1
 [0.2.0]:      https://github.com/pdmosses/agda-pages/compare/v0.1.0...v0.2.0
 [0.1.0]:      https://github.com/pdmosses/agda-pages/compare/v0.0.1...v0.1.0
