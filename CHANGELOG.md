@@ -31,7 +31,7 @@ No unreleased updates
 
 ### Changed
 
--   Fix CSS for `Background` class in LaTeX variant (#6)
+-   Fix CSS for `Background` class in LaTeX variant, see [issue #6]
 
 ### Added
 
@@ -195,6 +195,8 @@ will be used for development, and inherently unstable.
 
 [MaterialX]:           https://jaywhj.github.io/mkdocs-materialx/index.html
 [Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/
+
+[issue #6]:   https://github.com/pdmosses/agda-pages/issues/6
 
 [unreleased]: https://github.com/pdmosses/agda-pages/compare/v0.2.2...HEAD
 [0.2.2]:      https://github.com/pdmosses/agda-pages/compare/v0.2.1...v0.2.2
