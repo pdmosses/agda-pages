@@ -2,20 +2,20 @@
 
   /* Aspects. */
   .Agda .Comment       { color: #FF7F24 }
-  .Agda .Background    { }
+  .Agda .Background    { color: white   }
   .Agda .Markup        { color: #FFFFFF }
   .Agda .Keyword       { color: #FF9932 }
   .Agda .String        { color: #DD4D4D }
   .Agda .Number        { color: #9010E0 }
   .Agda .Symbol        { color: #BFBFBF }
   .Agda .PrimitiveType { color: #8080FF }
-  .Agda .Pragma        { color: white }
-  .Agda .Operator      { }
+  .Agda .Pragma        { color: white   }
+  .Agda .Operator      { color: white   }
   .Agda .Hole          { background: #606060 }
 
   /* NameKinds. */
-  .Agda .Bound                  { color: white }
-  .Agda .Generalizable          { color: white }
+  .Agda .Bound                  { color: white   }
+  .Agda .Generalizable          { color: white   }
   .Agda .InductiveConstructor   { color: #29CC29 }
   .Agda .CoinductiveConstructor { color: #29CC29 }
   .Agda .Datatype               { color: #8080FF }
@@ -28,7 +28,7 @@
   .Agda .Record                 { color: #8080FF }
 
   /* OtherAspects. */
-  .Agda .DottedPattern        {}
+  .Agda .DottedPattern        { color: white                        }
   .Agda .UnsolvedMeta         { color: white; background: #806B00 }
   .Agda .UnsolvedConstraint   { color: white; background: #806B00 }
   .Agda .TerminationProblem   { color: white; background: #802400 }
@@ -39,13 +39,9 @@
   .Agda .ShadowingInTelescope { color: white; background: #808080 }
 
   /* Standard attributes. */
-  .Agda a { text-decoration: none }
-  .Agda a.Background { color: white; text-decoration: none }
-  .Agda a:not(Background)[href]:hover { background-color: #606060 }
-  .Agda a:not(Background)[href].hover-highlight { background-color: #606060 }
+  .Agda a                       { text-decoration: none       }
+  .Agda a[href]:hover           { background-color: #606060 }
+  .Agda a[href].hover-highlight { background-color: #606060 }
 
-  :root > * {
-    --md-typeset-mark-color: #606060;
-  }
-
+  :root > *              { --md-typeset-mark-color: #606060; }
 }
