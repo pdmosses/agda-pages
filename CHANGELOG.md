@@ -22,9 +22,12 @@ git submodule update --remote
 
 ----
 
-## [Unreleased]: 2026-12-26
+## [Unreleased]: 2026-12-27
 
-No unreleased updates
+### Added
+
+-   Experimental support for generating LaTeX from `*.lagda.md` source files
+    (not yet documented, and needing improvement re hiding and citations)
 
 ----
 
