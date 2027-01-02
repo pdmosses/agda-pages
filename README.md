@@ -22,6 +22,7 @@ the following files:
 -   `javascripts/*.js`: Javascript files for Agda highlighting and [KaTeX]
 -   `overrides/partials/path.html`: customization of MaterialX theme
 -   `stylesheets/*.css`: CSS files for Agda code highlighting
+-   `agda-pages-latex.mk`: make-commands for latex generation
 -   `agda-pages.mk`: make-commands for website generation and deployment
 -   `agda-pages.yml`: a partial configuration file for generated websites
 
@@ -31,6 +32,7 @@ The remaining files document the installation and use of Agda-Pages:
 -   `agda-pages-features.yml`: the default list of theme features
 -   `CHANGELOG.md`: summary of significant changes to the `main` branch
 -   `dependencies.sh`: a shell script to report installed package versions
+-   `postprocess-latex.pl`: a Perl script to process `AgdaRef` commands
 -   `LICENSE`: MIT license
 -   `README.md`: this file
 -   `skip.txt`: a URL pattern for [linkcheck] to ignore
